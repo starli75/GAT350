@@ -57,82 +57,11 @@
       ]
     },
     {
-      "name": "PumpkinCat",
-      "type": "Actor",
-      "transform": {
-        "position": [ -1.5, -1.80, -1 ],
-        "scale": [2, 2, 2]
-      },
-      "components": [
-        {
-          "type": "ModelComponent",
-          "model": "models/pumpkin_cat.glb"
-        }
-      ]
-    },
-    {
-      "name": "Cubone",
-      "type": "Actor",
-      "transform": {
-        "position": [ -1.25, -1.80, 0 ],
-        "rotation": [0, 90, 0]
-      },
-      "components": [
-        {
-          "type": "ModelComponent",
-          "model": "models/cubone.glb"
-        }
-      ]
-    },
-    {
-      "name": "Forest",
-      "type": "Actor",
-      "transform": {
-        "position": [ 0, 0, 0 ],
-        "scale": [ 20, 20, 20 ]
-      },
-      "components": [
-        {
-          "type": "ModelComponent",
-          "model": "models/forest_scene.glb"
-        }
-      ]
-    },
-    {
-      "name": "Tubbs",
-      "type": "Actor",
-      "transform": {
-        "position": [ 0, -2, 0 ],
-        "scale": [ 2, 2, 2 ]
-      },
-      "components": [
-        {
-          "type": "ModelComponent",
-          "model": "models/tubbs_the_cat.glb"
-        }
-      ]
-    },
-    {
-      "name": "Flower",
-      "type": "Actor",
-      "transform": {
-        "position": [ -0.5, -2.3, -0.75 ],
-        "scale": [ 0.45, 0.45, 0.45 ]
-      },
-      "components": [
-        {
-          "type": "ModelComponent",
-          "model": "models/rose.glb"
-        }
-      ]
-    },
-    {
       "name": "Plane",
       "type": "Actor",
-      "tag": "Sphere",
+      "tag": "Ground",
       "transform": {
-        "position": [ 0, 0, 3 ],
-        "scale": [ 1, 1, 1 ]
+        "position": [ 0, -1, 0 ]
       },
       "components": [
         {

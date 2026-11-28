@@ -13,7 +13,7 @@ namespace nu
 		m_input = std::make_unique<Input>();
 		m_editor = std::make_unique<Editor>();
 
-		m_renderer->Initialize("Game Engine", 1280, 1024);
+		m_renderer->Initialize("Game Engine", 1920, 1080);
 		m_audio->Initialize();
 		m_input->Initialize();
 		m_editor->Initialize(*m_renderer);
