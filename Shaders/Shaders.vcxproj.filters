@@ -42,10 +42,10 @@
     <FxCompile Include="skybox.vert.hlsl">
       <Filter>Shaders</Filter>
     </FxCompile>
-    <FxCompile Include="reflect-refract.frag.hlsl">
+    <FxCompile Include="reflection.vert.hlsl">
       <Filter>Shaders</Filter>
     </FxCompile>
-    <FxCompile Include="reflect-refract.vert.hlsl">
+    <FxCompile Include="refraction.vert.hlsl">
       <Filter>Shaders</Filter>
     </FxCompile>
   </ItemGroup>
