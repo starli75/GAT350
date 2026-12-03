@@ -80,7 +80,7 @@ namespace nu
 
 		for (const auto& actor : m_actors)
 		{
-			if (actor)
+			if (actor->IsActive())
 				actor->Draw(renderer);
 		}
 	}
