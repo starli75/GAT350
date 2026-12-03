@@ -19,9 +19,22 @@ namespace nu
 		res_t<T> GetWithID(const std::string& id, const std::string& name, Args&& ... args);
 
 		const auto& GetAll() { return m_resources; }
+		
+		bool AddResource(const std::string& name, const res_t<Resource>& resource)
+		{
+			auto iter = m_resources.find(name);
 
-		template<std::derived_from<Resource> T = Resource>
-		bool AddResource(const std::string& name, const res_t<T>& resource);
+			if (iter != m_resources.end())
+			{
+				std::cerr << "Resource already exists: " << name << std::endl;
+				return false;
+			}
+
+			resource->SetName(name);
+			m_resources[name] = resource;
+
+			return true;
+		}
 
 		void Clear() { m_resources.clear(); }
 
