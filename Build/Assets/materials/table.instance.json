@@ -1,0 +1,9 @@
+{
+	"type": "material_instance",
+	"material": "materials/phong-normal.material.json",
+	"tiling": [ 1, 1 ],
+	"textures": {
+		"base_map": "textures/wooden_bucket_diffuse.jpg",
+		"normal_map":  "textures/wooden_bucket_normal.jpg"
+	}
+}

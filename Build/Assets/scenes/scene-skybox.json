@@ -88,47 +88,208 @@
       ]
     },
     {
-      "name": "Reflection",
+      "name": "PumpkinCat",
       "type": "Actor",
-      "active": true,
       "transform": {
-        "position": [ -2, 0, 0 ]
+        "position": [ -1.5, 0.20, -1 ],
+        "scale": [ 2, 2, 2 ]
       },
       "components": [
         {
           "type": "ModelComponent",
-          "model": "models/ogre.obj",
+          "model": "models/pumpkin_cat.glb"
+        }
+      ]
+    },
+    {
+      "name": "Cubone",
+      "type": "Actor",
+      "transform": {
+        "position": [ -1.25, 0.20, -0.1 ],
+        "rotation": [ 0, 0, 0 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/cubone.glb"
+        }
+      ]
+    },
+    {
+      "name": "Forest",
+      "type": "Actor",
+      "transform": {
+        "position": [ 0, 2, 0 ],
+        "scale": [ 20, 20, 20 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/forest_scene.glb"
+        }
+      ]
+    },
+    {
+      "name": "Forest",
+      "type": "Actor",
+      "transform": {
+        "position": [ 0, 2, 0 ],
+        "scale": [ 20, 20, 20 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/forest_scene.glb"
+        }
+      ]
+    },
+    {
+      "name": "Tubbs",
+      "type": "Actor",
+      "transform": {
+        "position": [ 0, 0, 0 ],
+        "scale": [ 2, 2, 2 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/tubbs_the_cat.glb"
+        }
+      ]
+    },
+    {
+      "name": "Flower",
+      "type": "Actor",
+      "transform": {
+        "position": [ -0.5, -0.3, -0.75 ],
+        "scale": [ 0.45, 0.45, 0.45 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/rose.glb"
+        }
+      ]
+    },
+    {
+      "name": "BubbleOne",
+      "type": "Actor",
+      "transform": {
+        "position": [ 2, 2, 2 ],
+        "scale": [ 0.15, 0.15, 0.15 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/refraction.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "BubbleTwo",
+      "type": "Actor",
+      "transform": {
+        "position": [ 2, 2, 2 ],
+        "scale": [ 0.15, 0.15, 0.15 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/refraction.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "BubbleThree",
+      "type": "Actor",
+      "transform": {
+        "position": [ 2, 2, 2 ],
+        "scale": [ 0.15, 0.15, 0.15 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/refraction.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "BubbleFour",
+      "type": "Actor",
+      "transform": {
+        "position": [ 2, 2, 2 ],
+        "scale": [ 0.15, 0.15, 0.15 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/refraction.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "BubbleFive",
+      "type": "Actor",
+      "transform": {
+        "position": [ 2, 2, 2 ],
+        "scale": [ 0.15, 0.15, 0.15 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/refraction.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "BubbleSix",
+      "type": "Actor",
+      "transform": {
+        "position": [ 2, 2, 2 ],
+        "scale": [ 0.15, 0.15, 0.15 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/refraction.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "Puddle",
+      "type": "Actor",
+      "transform": {
+        "position": [ 1, -0.2, -0.2 ],
+        "rotation": [ -90, 0, 0 ],
+        "scale": [ 0.15, 0.15, 0.15 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/Puddle.fbx",
           "materials": [ "materials/reflection.instance.json" ]
         }
       ]
     },
     {
-      "name": "Ogre",
+      "name": "Bucket",
       "type": "Actor",
-      "active": true,
       "transform": {
-        "position": [ 0, 0, 0 ]
+        "position": [ -1.25, -0.20, 0 ],
+        "rotation": [ -90, 0, 0 ],
+        "scale": [1.5, 1.5, 1.5]
       },
       "components": [
         {
           "type": "ModelComponent",
-          "model": "models/ogre.obj",
-          "materials": [ "materials/ogre.instance.json" ]
-        }
-      ]
-    },
-    {
-      "name": "Refraction",
-      "type": "Actor",
-      "active": true,
-      "transform": {
-        "position": [ 2, 0, 0 ]
-      },
-      "components": [
-        {
-          "type": "ModelComponent",
-          "model": "models/ogre.obj",
-          "materials": [ "materials/refraction.instance.json" ]
+          "model": "models/wooden_bucket.fbx",
+          "materials": [ "materials/table.instance.json" ]
         }
       ]
     },

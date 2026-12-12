@@ -1,10 +1,10 @@
 {
   "faces": [
-    "textures/skybox/posx.jpg",
-    "textures/skybox/negx.jpg",
-    "textures/skybox/posy.jpg",
-    "textures/skybox/negy.jpg",
-    "textures/skybox/posz.jpg",
-    "textures/skybox/negz.jpg"
+    "textures/skybox/right.png",
+    "textures/skybox/left.png",
+    "textures/skybox/up.png",
+    "textures/skybox/down.png",
+    "textures/skybox/front.png",
+    "textures/skybox/back.png"
   ]
 }
